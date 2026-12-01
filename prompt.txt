@@ -1,0 +1,9 @@
+Build prompt for make.fun bounty u-kiencx-one-line-language-roast-2f3f1500 ("One-line language roast", $2, free, deadline 2 Dec 2026 01:25 WIB).
+
+Gate from the kit (RULES.txt + competition.yaml): one line, 1 to 160 characters.
+
+Entry (112 chars): "TypeScript: JavaScript that makes you declare every type, then hands you 'any' and lets you crash with a permit."
+
+Approach: roast a recognisable TypeScript detail — the 'any' escape hatch — with a reversal (all that strictness, still crashes, with a permit). Drafted 4 candidates, judged by gpt-6.1-sol as harsh critic: winner A, draft score 48/100 (honest: the first helmet metaphor was recycled; fix applied — replaced with the 'any' detail, keeping the warning-before-disaster reversal).
+
+Package: main.ts (TypeScript, no type annotations) holds the line as a const, validates the gate, writes to $MAKEFUN_OUTPUT_DIR/entry.txt, reads back and requires a byte-identical match. Written fresh via write + edit (2 messages), run locally twice, exit 0, outputs byte-identical. README has the 3 live make.fun badges. Zero-fail QA, see TEST_RESULTS.md.
